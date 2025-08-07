@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Landing page Demo using bootstrap</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+   
+    <!--adding bootstrap link-->
+</head>
+<body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <a class="navbar-brand" href="#">Edu Future institution</a>
+
+        <div class="collapse navbar-collapse">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Apply online</a></li>
+
+            </ul>
+
+        </div>
+    </nav>
+    <!--Hero Card-->
+    <div class="container mt-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h2>Welcome to our instititute Edu Future</h2>
+                 <p>Your future begins here !!! Explore world class education opportunities</p>
+                 <button class="btn btn-success" >Explore courses </button>
+            </div>
+        </div>
+    </div>
+    <!--Courses Card-->
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Engineering</h5>
+                        <p class="card-text"> 4year Technical program in various Domain</p>
+                        <button class="bn btn-primary">Know More</button>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Arts & Science</h5>
+                        <p class="card-text"> Buikd creativity and analytical across stream</p>
+                        <button class="bn btn-primary">Know More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Agriculture</h5>
+                        <p class="card-text">To know more Agriculture in farms</p>
+                        <button class="bn btn-primary">Know More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+       
+    </div>
+    <!--Admission Form-->
+     <div class="container mt-5">
+    <h3>Admission form</h3>
+    <div id="alertBox"></div>
+    <div id="admissionForm">
+        <form id="admissionForm">
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" id="name" class="form-control">
+            </div>
+             <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email" class="form-control">
+            </div>
+             <div class="form-group">
+                <label>Contact Number</label>
+                <input type="text" id="contact" class="form-control">
+            </div>
+             <div class="form-group">
+                <label>Courses:</label>
+                <select name="form-control" id="course">
+                    <option value="">---Select---</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Management">Management</option>
+                    <option value="Arts & Science">Arts & Science</option>
+                    <option value="Agriculture">Agriculture</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+        <div id="submittedData" class="mt-4"></div>
+        <!--we will be using for displaying message dynamically using Js after submmitting-->
+        <div id="submittedData" class="mt-4"></div>
+    </div>
+        </div>
+    <!--for Alert we will use javascript-->
+
+<script src="script1.js"></script>
+</body>
+</html>
